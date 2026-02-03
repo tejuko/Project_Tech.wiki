@@ -3,3 +3,15 @@
 **Maandag**
 Vandaag was de kickoff van het project. Met toelichting over de eindopdracht, het rooster en de werkwijze. We hebben de opdracht gekregen om de Kennisbank te bestuderen van hoofdstuk 1 t/m 4, de kennisbank is hier te vinden: [Link Kennisbank](https://bnieskens.notion.site/Kennisbank-6aacb7846e5a4cd790950905e1adedde)
 Deze hoofdstukken gaan over variabelen, datatypes, Logica en Arrays. Verder moeten we op Scrimba de opdrachten P001 tot P008 te maken. Dit is de link naar Scrimba: [Link Scrimba](https://v1.scrimba.com/playlist/pKVWv5BUB)
+
+Voor de opdrachten heb ik w3schools gebruikt.
+* PT 001: [JavaScript Variables](https://www.w3schools.com/js/js_variables.asp)
+* PT 002: [JavaScript Scope](https://www.w3schools.com/js/js_scope.asp)
+* PT 003: [JavaScript ](url)
+* PT 004: [JavaScript ](url)
+* PT 005: [JavaScript ](url)
+* PT 006: [JavaScript ](url)
+* PT 007: [JavaScript ](url)
+* PT 008: [JavaScript Loops](https://www.w3schools.com/js/js_loops.asp)
+* PT 009: [JavaScript ](url)
+***
