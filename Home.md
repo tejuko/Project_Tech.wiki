@@ -15,3 +15,7 @@ Voor de opdrachten heb ik w3schools gebruikt.
 * PT 008: [JavaScript Loops](https://www.w3schools.com/js/js_loops.asp)
 * PT 009: [JavaScript ](url)
 ***
+**Dinsdag**
+Tijdens de eerste les kregen we meer uitleg over javascript en gingen we gezamelijk door een aantal opdrachten heen.
+
+Tijdens de tweede les werd meer verteld over API's en welke soorten er zijn. We kunnen Browser Web API, of een Online Data API gebruiken voor dit project. [Chess.com API](https://www.chess.com/news/view/published-data-api) dit is een voorbeeld van een Web API, deze word aangesproken door Fetch.
