@@ -20,8 +20,11 @@ Tijdens de eerste les kregen we meer uitleg over javascript en gingen we gezamel
 
 Tijdens de tweede les werd meer verteld over API's en welke soorten er zijn. We kunnen Browser Web API, of een Online Data API gebruiken voor dit project. [Chess.com API](https://www.chess.com/news/view/published-data-api) dit is een voorbeeld van een Web API, deze word aangesproken door Fetch. Hier is een lijst met public APIs die je kunt gebruiken: [API's](https://github.com/public-apis/public-apis) Meer over JSON, JSON is een indeling voor data die gemakkelijk te lezen en te schrijven is voor zowel mensen als machines. Hier een voorbeeld: <br>
 {<br>
-"naam": Tess,<br>
+"naam": "Tess",<br>
 "leeftijd": 23,<br>
-"locatie": Amsterdam,<br>
+"locatie": "Amsterdam",<br>
 }<br>
-Zoals je dus kunt zien, erg duidelijk en overzichtelijk.
+Zoals je dus kunt zien, erg duidelijk en overzichtelijk. Dit zijn een paar API's die mij leuk lijken tot nu toe, ik zet ze hieronder:<br>
+* [Rick & Morty API](https://rickandmortyapi.com/)
+* [Magic the Gathering](https://magicthegathering.io/)
+* [Meme maker](https://mememaker.github.io/API/)
