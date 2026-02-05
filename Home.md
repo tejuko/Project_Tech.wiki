@@ -28,3 +28,8 @@ Zoals je dus kunt zien, erg duidelijk en overzichtelijk. Dit zijn een paar API's
 * [Rick & Morty API](https://rickandmortyapi.com/)
 * [Magic the Gathering](https://magicthegathering.io/)
 * [Meme maker](https://mememaker.github.io/API/)
+
+Verder heb ik vandaag alle oefeningen op Scrimba afgemaakt.
+***
+**Donderdag**
+Meer leren over commando's, zie lesmateriaal HTML en CLI. Dit moet ik nog even doornemen. Verder gaan we leren over Node.js en NPM, zie ook lesmateriaal Node.js en NPM op DLO. 
