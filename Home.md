@@ -32,4 +32,15 @@ Zoals je dus kunt zien, erg duidelijk en overzichtelijk. Dit zijn een paar API's
 Verder heb ik vandaag alle oefeningen op Scrimba afgemaakt.
 ***
 **Donderdag**
-Meer leren over commando's, zie lesmateriaal HTML en CLI. Dit moet ik nog even doornemen. Verder gaan we leren over Node.js en NPM, zie ook lesmateriaal Node.js en NPM op DLO. 
+Meer leren over commando's, zie lesmateriaal HTML en CLI. Dit moet ik nog even doornemen. Verder gaan we leren over Node.js en NPM, zie ook lesmateriaal Node.js en NPM op DLO. Ik heb tijdens de les van alles geïnstalleerd, Nodemon, node.js en express. npm init maakt een package.json. In de tweede les gingen we het meer over routes hebben. Client, Server, Database. We moesten nu onze express server uitbreiden, dit is wat ik heb gedaan: 
+De Express-server maakt nu gebruik van routing om verschillende pagina’s te serveren. Static bestanden zoals CSS en afbeeldingen worden geserveerd via express.static. Met route parameters kan dynamische content worden opgehaald. POST-requests worden verwerkt met middleware en onbekende routes geven een 404-error. De req-parameter bevat informatie over het verzoek van de gebruiker en res wordt gebruikt om een antwoord terug te sturen. Na het inloggen wordt de gebruiker doorgestuurd naar zijn persoonlijke profielpagina met behulp van res.redirect(). De route parameter bevat de gebruikersnaam, waardoor dynamische profielpagina’s mogelijk zijn. <br>
+| requests /responds | routes |
+| --- | --- |
+| req.params.username   // uit /profile/:username | / → homepage |
+| req.body.username     // uit login form (POST) | /about → about pagina |
+| req.method            // GET of POST | /login → login form |
+| req.url               // de opgevraagde URL | login submit → POST request |
+| res.send()        // stuurt tekst | /profile/jan → route parameter |
+| res.sendFile()    // stuurt HTML bestand | /ietsdatnietbestaat → 404 error |
+| res.status(404)   // zet HTTP status | --- |
+
