@@ -44,3 +44,6 @@ De Express-server maakt nu gebruik van routing om verschillende pagina’s te se
 | res.sendFile()    // stuurt HTML bestand | /ietsdatnietbestaat → 404 error |
 | res.status(404)   // zet HTTP status | --- |
 
+##Week 2
+**Maandag**
+De les begon met uitleg over Git, hier weet ik wel al veel over en toevallig had ik alles van de Github Basics al gedaan dus dat was fijn, alleen wist ik nog niet veel over .gitignore. Dus daar heb ik aan gewerkt, en momenteel bezit mijn bestand dus een .gitignore file die de node-modules negeert. Ook heb ik een nieuwe Wiki pagina aangemaakt om daarin later de uitleg van mijn code in bij te houden, of meer informatie over de code. Zodat alles overzichtelijk blijft. Verder is [GitHub Docs](https://docs.github.com/en) een goede plek om meer informatie te vinden over GitHub en hoe bepaalde dingen werken.
